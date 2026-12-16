@@ -272,6 +272,26 @@ function LandingPage() {
               Free forever plan · No credit card required · Cancel anytime
             </p>
 
+            {/* Hero image */}
+            <figure className="relative mx-auto mt-14 max-w-xl">
+              <div
+                aria-hidden="true"
+                className="absolute -inset-6 rounded-[2.5rem] bg-gradient-to-tr from-violet-600/30 via-transparent to-sky-500/30 blur-2xl"
+              />
+              <img
+                src="/parrot.png"
+                alt="Ярко-красный попугай ара крупным планом"
+                width={494}
+                height={740}
+                loading="eager"
+                decoding="async"
+                className="relative mx-auto max-h-[26rem] w-auto rounded-3xl border border-white/10 object-cover shadow-2xl shadow-violet-950/50"
+              />
+              <figcaption className="relative mt-4 text-xs text-neutral-500">
+                Our mascot, Captain Nimbus 🦜
+              </figcaption>
+            </figure>
+
             {/* Product preview mock */}
             <div className="relative mx-auto mt-20 max-w-5xl">
               <div
